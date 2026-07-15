@@ -3,6 +3,14 @@ import { ExternalLink, Github } from 'lucide-react'
 
 const PROJECTS = [
   {
+    title: 'LinkVault',
+    tech: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'Tailwind CSS'],
+    desc: 'Full-stack URL shortener with click analytics. Users sign up, create short links, and track how many times each link was clicked. Built with real auth, a PostgreSQL database, and server-side API routes.',
+    live: 'https://linkvault-mu-liart.vercel.app/',
+    repo: 'https://github.com/dishabisht17/linkvault',
+    accent: 'from-violet to-cyanlit',
+  },
+  {
     title: 'Password Vault',
     tech: ['React.js', 'JavaScript'],
     desc: 'Password generator with adjustable length, character toggles, copy-to-clipboard, and a live password strength meter.',
@@ -19,6 +27,14 @@ const PROJECTS = [
     accent: 'from-cyanlit to-bluelit',
   },
   {
+    title: 'Currency Converter',
+    tech: ['HTML', 'CSS', 'JavaScript'],
+    desc: 'Real-time currency converter using the Frankfurter API. Supports multiple currencies with live exchange rates fetched on demand.',
+    live: 'https://currency-converter-pi-pink-37.vercel.app/',
+    repo: 'https://github.com/dishabisht17/currency-converter',
+    accent: 'from-bluelit to-cyanlit',
+  },
+  {
     title: 'Task Manager App',
     tech: ['HTML', 'CSS', 'JavaScript'],
     desc: 'Responsive task management app with add/delete/manage functionality, real-time task updates, completion tracking, and a mobile-friendly UI.',
@@ -27,7 +43,6 @@ const PROJECTS = [
     accent: 'from-violet to-bluelit',
   },
 ]
-
 export default function Projects() {
   return (
     <section id="projects" className="section-pad relative px-6">
